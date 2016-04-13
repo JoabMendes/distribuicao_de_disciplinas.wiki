@@ -1,4 +1,4 @@
-# Título: Distrição de disciplina
+# Título: Distrição de disciplina para professores da Diretoria Ensino (DA)
 
 ## Ator
 * Coordenador de área, aqui simplesmente nomeado como usuário
@@ -32,7 +32,26 @@
 
 ### 02. Curso
 3.1 A medida que o usuário digita o curso, o sistema recupera uma lista de curos do período letivo anteriormente informado e apresenta ao usuário
+
 3.2 O usuário seleciona um curso
+
 3.3 O sistema registra a seleção de curso
+
 3.4 O sistema vai para o passo 5 do fluxo de execução
+
+
+
+# Projeto das funções do sistema
+
+## Função: salvar distribuição
+* assinatura distribuir(periodo, curso, disciplina, professores)
+* pré-condições
+  * objetos periodo, curso, disciplina, e professores serem válido, diferentes de nulo
+  * objeto curso ter relacionamento com objeto periodo
+  * objeto disciplina ter relacionamento com objeto curso
+  * professores não ultrapassar a carga-horária máxima (aviso)
+    * Dedicação Exclusiva (DE) e 40h tem limite de 16h
+    * 20h tem limite de 11h
+* pós-condições
+  * criar uma instância que guarde as relações entre os objetos periodo, curso, disciplina, professores
 

@@ -19,16 +19,22 @@
 5. O usuário informa a disciplina
 6. O sistema recupera a disciplina do curso do período letivo
 7. O usuário informa os professores
-8. O usuário solicita Salvas a distribuição de disciplina para os professores
-9. O sistema salva a distribuição
+8. O sistema para cada professore verifica a carga-horária atual e acrescenta a da disciplina
+9. O sistema apresenta o professor em azul porque ele tem carga-horária menor que a máxima
+10. O usuário solicita Salvas a distribuição de disciplina para os professores
+11. O sistema salva a distribuição
 
 ## Fluxos alternativos
 
 ### 01. Período letivo
 1.1 A medida que o usuário digita o período letivo, o sistema recupera uma lista de períodos e apresenta ao usuário
+
 1.2 O usuário seleciona um período letivo
+
 1.3 O sistema registra a seleção
+
 1.4 O sistema vai para o passo 3 do fluxo de execução
+
 
 ### 02. Curso
 3.1 A medida que o usuário digita o curso, o sistema recupera uma lista de curos do período letivo anteriormente informado e apresenta ao usuário
@@ -40,6 +46,11 @@
 3.4 O sistema vai para o passo 5 do fluxo de execução
 
 
+### 09. Carga-horária máxima
+9.1.professores que ultrapassem a carga-horária máxima, o sistema apresenta em vermelho
+    * Dedicação Exclusiva (DE) e 40h tem limite de 16h
+    * 20h tem limite de 11h
+
 
 # Projeto das funções do sistema
 
@@ -49,9 +60,6 @@
   * objetos periodo, curso, disciplina, e professores serem válido, diferentes de nulo
   * objeto curso ter relacionamento com objeto periodo
   * objeto disciplina ter relacionamento com objeto curso
-  * professores não ultrapassar a carga-horária máxima (aviso)
-    * Dedicação Exclusiva (DE) e 40h tem limite de 16h
-    * 20h tem limite de 11h
 * pós-condições
   * criar uma instância que guarde as relações entre os objetos periodo, curso, disciplina, professores
-
+  * se o curso não tiver contido no período, o sistema adiciona e cria uma instância como descrito acima

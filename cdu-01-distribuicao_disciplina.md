@@ -19,7 +19,7 @@
 5. O usuário informa a disciplina
 6. O sistema recupera a disciplina do curso do período letivo
 7. O usuário informa os professores
-8. O sistema para cada professore verifica a carga-horária atual e acrescenta a da disciplina
+8. O sistema para cada professor incrementa a carga-horária atual com a da disciplina selecionada acima
 9. O sistema apresenta o professor em azul porque ele tem carga-horária menor que a máxima
 10. O usuário solicita Salvas a distribuição de disciplina para os professores
 11. O sistema salva a distribuição
@@ -55,7 +55,7 @@
 # Projeto das funções do sistema
 
 ## Função: salvar distribuição
-* assinatura distribuir(periodo, curso, disciplina, professores)
+* assinatura Distribuir.distribuir(periodo, curso, disciplina, professores)
 * pré-condições
   * objetos periodo, curso, disciplina, e professores serem válido, diferentes de nulo
   * objeto curso ter relacionamento com objeto periodo
@@ -63,3 +63,8 @@
 * pós-condições
   * criar uma instância que guarde as relações entre os objetos periodo, curso, disciplina, professores
   * se o curso não tiver contido no período, o sistema adiciona e cria uma instância como descrito acima
+
+## Função: incrementar carga-horária do professor
+* assinatura 
+* pré-condições
+* pós-condições

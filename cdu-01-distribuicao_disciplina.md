@@ -62,9 +62,11 @@
   * objeto disciplina ter relacionamento com objeto curso
 * pós-condições
   * criar uma instância que guarde as relações entre os objetos periodo, curso, disciplina, professores
-  * se o curso não tiver contido no período, o sistema adiciona e cria uma instância como descrito acima
 
 ## Função: incrementar carga-horária do professor
-* assinatura 
+* assinatura CargaHoraria professor.getCargaHoraria(periodo, disciplina)
 * pré-condições
+  * Disciplina e período precisam ser válidos, diferente de nulo;
+  * Periodo tem que estar aberto para distribuição.
 * pós-condições
+  * Retorna uma instância que guarda a carga horaria do professor distribuída para aquele período

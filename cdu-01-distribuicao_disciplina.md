@@ -67,6 +67,7 @@
 * assinatura CargaHoraria professor.getCargaHoraria(periodo, disciplina)
 * pré-condições
   * Disciplina e período precisam ser válidos, diferente de nulo;
-  * Periodo tem que estar aberto para distribuição.
+  * Periodo tem que estar aberto para distribuição;
+  * Disciplina deve ter carga horária maior que zero.
 * pós-condições
   * Retorna uma instância que guarda a carga horaria do professor distribuída para aquele período

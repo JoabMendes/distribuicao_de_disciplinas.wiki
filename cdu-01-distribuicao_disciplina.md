@@ -64,7 +64,7 @@
   * criar uma instância que guarde as relações entre os objetos periodo, curso, disciplina, professores
 
 ## Função: calcular a carga-horária distribuída do professor
-* assinatura CargaHoraria professor.getCargaHoraria(periodo, disciplina)
+* assinatura CargaHoraria professor.calcularCHDistribuida(periodo, disciplina)
 * pré-condições
   * Disciplina e período precisam ser válidos, diferente de nulo;
   * Periodo tem que estar aberto para distribuição;

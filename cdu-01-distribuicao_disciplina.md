@@ -19,7 +19,7 @@
 5. O usuário informa a disciplina
 6. O sistema recupera a disciplina do curso do período letivo
 7. O usuário informa os professores
-8. O sistema para cada professor incrementa a carga-horária atual com a da disciplina selecionada acima
+8. O sistema para cada professor calcula a carga-horária distribuída atual com a da disciplina selecionada acima
 9. O sistema apresenta o professor em azul porque ele tem carga-horária menor que a máxima
 10. O usuário solicita Salvas a distribuição de disciplina para os professores
 11. O sistema salva a distribuição
@@ -63,11 +63,11 @@
 * pós-condições
   * criar uma instância que guarde as relações entre os objetos periodo, curso, disciplina, professores
 
-## Função: incrementar carga-horária do professor
+## Função: calcular a carga-horária distribuída do professor
 * assinatura CargaHoraria professor.getCargaHoraria(periodo, disciplina)
 * pré-condições
   * Disciplina e período precisam ser válidos, diferente de nulo;
   * Periodo tem que estar aberto para distribuição;
   * Disciplina deve ter carga horária maior que zero.
 * pós-condições
-  * Retorna uma instância que guarda a carga horaria do professor distribuída para aquele período
+  * Retorna uma instância que guarda a carga horária distribuída do professor para aquele período com incremento da CH da disciplina

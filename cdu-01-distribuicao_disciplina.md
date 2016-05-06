@@ -1,11 +1,11 @@
-# Título: Distrição de disciplina para professores da Diretoria Ensino (DA)
+# Título: Distribuição de disciplina para professores da Diretoria Ensino (DA)
 
 ## Ator
 * Coordenador de área, aqui simplesmente nomeado como usuário
 
 ## Pré-requisito
 1. ter um semestre letivo válido
-2. ter a lista de disicplinas para o semestre de um curso
+2. ter a lista de disciplinas para o semestre de um curso
 3. ter professores em exercício para vincular
 
 ## pós-condições
@@ -37,7 +37,7 @@
 
 
 ### 02. Curso
-3.1 A medida que o usuário digita o curso, o sistema recupera uma lista de curos do período letivo anteriormente informado e apresenta ao usuário
+3.1 A medida que o usuário digita o curso, o sistema recupera uma lista de cursos do período letivo anteriormente informado e apresenta ao usuário
 
 3.2 O usuário seleciona um curso
 
@@ -57,17 +57,23 @@
 ## Função: salvar distribuição
 * assinatura Distribuir.distribuir(periodo, curso, disciplina, professores)
 * pré-condições
-  * objetos periodo, curso, disciplina, e professores serem válido, diferentes de nulo
-  * objeto curso ter relacionamento com objeto periodo
+  * objetos período, curso, disciplina, e professores serem válido, diferentes de nulo
+  * objeto curso ter relacionamento com objeto período
   * objeto disciplina ter relacionamento com objeto curso
 * pós-condições
-  * criar uma instância que guarde as relações entre os objetos periodo, curso, disciplina, professores
+  * criar uma instância que guarde as relações entre os objetos período, curso, disciplina, professores
 
-## Função: calcular a carga-horária distribuída do professor
-* assinatura CargaHoraria professor.calcularCHDistribuida(periodo, disciplina)
+## Função: calcular carga-horária distribuída do professor
+* assinatura CargaHoraria professor.calcularCHDistribuida(periodo)
 * pré-condições
-  * Disciplina e período precisam ser válidos, diferente de nulo;
-  * Periodo tem que estar aberto para distribuição;
-  * Disciplina deve ter carga horária maior que zero.
+  * Período precisam ser válido, diferente de nulo;
 * pós-condições
-  * Retorna uma instância que guarda a carga horária distribuída do professor para aquele período com incremento da CH da disciplina
+  * Retorna uma instância que guarda a carga horária distribuída do professor para aquele período
+
+## Função: incrementar carga-horária
+* assinatura CargaHoraria cargaHoraria.incrementar(cargaHoraria2)
+* pré-condições
+  * cargaHoraria2 deve ser valido, diferente de nulo;
+  * cargaHoraria2 deve ser maior ou igual a zero.
+* pós-condições
+  * Retorna uma instância que guarda a carga horária incrementada.

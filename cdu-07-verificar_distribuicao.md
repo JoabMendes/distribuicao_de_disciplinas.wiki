@@ -35,7 +35,7 @@
 
 ### Diagrama de classe UML das entidades
 
-![Diagrama de classe UML das entidades](../imagens/diagrama-classe-entidades.jpg)
+![Diagrama de classe UML das entidades](imagens/diagrama-classe-entidades.jpg)
 
 ### Projeto das funções do sistema
-![Diagrama de sequência UML do fluxo principal](../imagens/projeto-fp-verificar_distribuicao_disciplinas.jpg)
+![Diagrama de sequência UML do fluxo principal](imagens/projeto-fp-verificar_distribuicao_disciplinas.jpg)

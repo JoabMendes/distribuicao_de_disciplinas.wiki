@@ -31,7 +31,7 @@
 ### Diagrama de classe
 
 ### Projeto de GUI
-![Projeto inicial da GUI](../imagens/gui-verificar_distribuicao_disciplinas.jpg)
+![Projeto inicial da GUI](imagens/gui-verificar_distribuicao_disciplinas.jpg)
 
 ### Diagrama de classe UML das entidades
 

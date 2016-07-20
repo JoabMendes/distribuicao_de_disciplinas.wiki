@@ -8,3 +8,4 @@
 1. [Gerar documento com disciplinas com professores externo](cdu-04-Gerar_doc_disciplinas_professores_externos)
 1. [Importar dados do SUAP](cdu-05-importar_dados_suap)
 1. [Exportar dados para o SUAP](cdu-06-exportar_dados_suap)
+1. [Verificar distribuição de disciplinas](cdu-07-verificar_distribuicao)

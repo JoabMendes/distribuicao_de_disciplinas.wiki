@@ -1,0 +1,41 @@
+# Título: Verificar distribuição de disciplinas
+
+## Análise
+### Ator
+* Coordenador de área, aqui simplesmente nomeado como usuário
+
+### Pré-requisito
+1. Ter uma distribuição de disciplina com estado aberta
+
+### pós-condições
+1. Apresentar as inconformidades da distribuição de disciplina
+    1. Curso sem disciplina informada por semestre
+    1. Disciplina sem professor
+    1. Carga-horária distribuída do professor
+        1. Professores de contrato de 40h (40h ou DE), verificar se esta abaixo ou acima do mínimo que é 14 horas/aula
+        2. Professores de contrato de 20h, verificar se esta abaixo ou acima do mínimo que é 11 horas/aula
+        3. Considerar se o professor tem cargo administrativo
+
+### Fluxo de execução
+1. O usuário solicita ao sistema verificar um distribuição de disciplina de um determinado semestre;
+2. O sistema recupera as informações de distribuição de disciplina;
+3. O sistema verifica os cursos estão com as disciplinas e guarda as inconformidades;
+4. O sistema verifica se as disciplinas tem professores e guarda as inconformidades;
+5. O sistema verifica a carga-horária dos professores e guarda as inconformidades;
+6. O sistema apresenta as inconformidades ao usuário.
+
+### Fluxos alternativos
+
+## Projeto de software
+
+### Diagrama de classe
+
+### Projeto de GUI
+![Projeto inicial da GUI](../imagens/gui-verificar_distribuicao_disciplinas.jpg)
+
+### Diagrama de classe UML das entidades
+
+![Diagrama de classe UML das entidades](../imagens/diagrama-classe-entidades.jpg)
+
+### Projeto das funções do sistema
+![Diagrama de sequência UML do fluxo principal](../imagens/projeto-fp-verificar_distribuicao_disciplinas.jpg)

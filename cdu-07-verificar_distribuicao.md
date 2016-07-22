@@ -39,3 +39,70 @@
 
 ### Projeto das funções do sistema
 ![Diagrama de sequência UML do fluxo principal](imagens/projeto-fp-verificar_distribuicao_disciplinas.jpg)
+
+#### Função: listarInconformidades(semestre)
+**Tarefa para quarta-feira 27-07**
+- Equipe: Luan e Julian
+
+- Pré e pós condições
+
+- Classes de valores do domínio de entrada
+    - Valores válidos
+    - Valores inválidos
+
+- Código inicial de teste
+
+
+#### Função: Distribuicao.buscarPorSemestreAberto(semestre)
+**Tarefa para quarta-feira 27-07**
+- Equipe: Mannuel e Nirvana
+
+- Pré e pós condições
+
+- Classes de valores do domínio de entrada
+    - Valores válidos
+    - Valores inválidos
+
+- Código inicial de teste
+
+
+#### Função: objetoDistribuicao.listarInconformidadesDeDisciplinas()
+**Tarefa para quarta-feira 27-07**
+- Equipe: Duarte e Jamilo
+
+- Pré e pós condições
+
+- Classes de valores do domínio de entrada
+    - Valores válidos
+    - Valores inválidos
+
+- Código inicial de teste
+
+
+#### Função: objetoDistribuicao.listarInconformidadesDeProfessores()
+**Tarefa para quarta-feira 27-07**
+- Equipe: Adolfo (fonfon), Joabe e Pedro
+
+- Pré e pós condições
+
+- Classes de valores do domínio de entrada
+    - Valores válidos
+    - Valores inválidos
+
+- Código inicial de teste
+
+
+#### Função: Inconformidades.criarLista(distribuicao, disciplinas, professores)
+**Tarefa para quarta-feira 27-07**
+- Equipe: Jefferson e Maria Júlia
+
+- Pré e pós condições
+
+- Classes de valores do domínio de entrada
+    - Valores válidos
+    - Valores inválidos
+
+- Código inicial de teste
+
+
+###

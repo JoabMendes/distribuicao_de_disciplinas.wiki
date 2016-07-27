@@ -44,11 +44,26 @@
 **Tarefa para quarta-feira 27-07**
 - Equipe: Luan e Julian
 
-- Pré e pós condições
+- Pré condições 
+    - Sistema deve possuir uma distribuição atualmente aberta
+
+- Pós condições
+    - Retorna uma lista de inconformidades (lista pode ser vazia)
 
 - Classes de valores do domínio de entrada
     - Valores válidos
+        - Estado da distribuição deve ser "aberta";
+        - Distribuição deve ter 1 ou mais disciplinas associadas;
+        - Cada disciplina deve ter 1 ou mais professores associados;
+        - Disciplina deve ter uma carga horária;
+        - Distribuição deve ter um período de valor válido (igual ou maior que o atual); 
     - Valores inválidos
+        - Estado da distribuição for "fechada";
+        - Não haver disciplinas atribuídas à distribuição;
+        - Não haver pelo menos 1 professor associado a cada disciplina;
+        - Disciplina não ter uma carga horária válida;
+        - Distribuição ter um período de valor inválido (menor que o atual)
+
 
 - Código inicial de teste
 

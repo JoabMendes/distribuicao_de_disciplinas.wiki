@@ -1,0 +1,147 @@
+0 info it worked if it ends with ok
+1 verbose cli [ '/usr/bin/node', '/usr/bin/npm', 'install', '-g', 'markmon' ]
+2 info using npm@1.4.28
+3 info using node@v0.10.37
+4 verbose node symlink /usr/bin/node
+5 verbose cache add [ 'markmon', null ]
+6 verbose cache add name=undefined spec="markmon" args=["markmon",null]
+7 verbose parsed url { protocol: null,
+7 verbose parsed url   slashes: null,
+7 verbose parsed url   auth: null,
+7 verbose parsed url   host: null,
+7 verbose parsed url   port: null,
+7 verbose parsed url   hostname: null,
+7 verbose parsed url   hash: null,
+7 verbose parsed url   search: null,
+7 verbose parsed url   query: null,
+7 verbose parsed url   pathname: 'markmon',
+7 verbose parsed url   path: 'markmon',
+7 verbose parsed url   href: 'markmon' }
+8 silly lockFile e0a2fede-markmon markmon
+9 verbose lock markmon /home/luan/.npm/e0a2fede-markmon.lock
+10 silly lockFile e0a2fede-markmon markmon
+11 silly lockFile e0a2fede-markmon markmon
+12 verbose addNamed [ 'markmon', '' ]
+13 verbose addNamed [ null, '*' ]
+14 silly lockFile b3a77eb5-markmon markmon@
+15 verbose lock markmon@ /home/luan/.npm/b3a77eb5-markmon.lock
+16 silly addNameRange { name: 'markmon', range: '*', hasData: false }
+17 verbose request where is /markmon
+18 verbose request registry https://registry.npmjs.org/
+19 verbose request id 5ebf78d897a6f931
+20 verbose url raw /markmon
+21 verbose url resolving [ 'https://registry.npmjs.org/', './markmon' ]
+22 verbose url resolved https://registry.npmjs.org/markmon
+23 verbose request where is https://registry.npmjs.org/markmon
+24 info trying registry request attempt 1 at 09:33:06
+25 http GET https://registry.npmjs.org/markmon
+26 http 200 https://registry.npmjs.org/markmon
+27 silly registry.get cb [ 200,
+27 silly registry.get   { server: 'CouchDB/1.6.1 (Erlang OTP/R16B03)',
+27 silly registry.get     etag: '"8OO0MVK00M28TMJM5I1E4O4RP"',
+27 silly registry.get     'content-type': 'application/json',
+27 silly registry.get     'content-encoding': 'gzip',
+27 silly registry.get     'cache-control': 'max-age=300',
+27 silly registry.get     'content-length': '3060',
+27 silly registry.get     'accept-ranges': 'bytes',
+27 silly registry.get     date: 'Wed, 27 Jul 2016 12:33:09 GMT',
+27 silly registry.get     via: '1.1 varnish',
+27 silly registry.get     age: '0',
+27 silly registry.get     connection: 'keep-alive',
+27 silly registry.get     'x-served-by': 'cache-gru7120-GRU',
+27 silly registry.get     'x-cache': 'MISS',
+27 silly registry.get     'x-cache-hits': '0',
+27 silly registry.get     'x-timer': 'S1469622789.319288,VS0,VE143',
+27 silly registry.get     vary: 'Accept-Encoding' } ]
+28 silly addNameRange number 2 { name: 'markmon', range: '*', hasData: true }
+29 silly addNameRange versions [ 'markmon',
+29 silly addNameRange   [ '0.0.1', '0.0.2', '0.0.3', '0.0.4', '0.0.5', '0.0.6', '0.0.7' ] ]
+30 verbose addNamed [ 'markmon', '0.0.7' ]
+31 verbose addNamed [ '0.0.7', '0.0.7' ]
+32 silly lockFile 9644576e-markmon-0-0-7 markmon@0.0.7
+33 verbose lock markmon@0.0.7 /home/luan/.npm/9644576e-markmon-0-0-7.lock
+34 silly lockFile 81dc5098-js-org-markmon-markmon-0-0-7-tgz https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz
+35 verbose lock https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz /home/luan/.npm/81dc5098-js-org-markmon-markmon-0-0-7-tgz.lock
+36 verbose addRemoteTarball [ 'https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz',
+36 verbose addRemoteTarball   'ec1a0f7977ca410b00a8c5e6ca9681ccf61854e9' ]
+37 info retry fetch attempt 1 at 09:33:06
+38 verbose fetch to= /tmp/npm-3612-_sHQ9xgj/registry.npmjs.org/markmon/-/markmon-0.0.7.tgz
+39 http GET https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz
+40 http 200 https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz
+41 silly lockFile 81dc5098-js-org-markmon-markmon-0-0-7-tgz https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz
+42 silly lockFile 81dc5098-js-org-markmon-markmon-0-0-7-tgz https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz
+43 silly lockFile 9644576e-markmon-0-0-7 markmon@0.0.7
+44 silly lockFile 9644576e-markmon-0-0-7 markmon@0.0.7
+45 silly lockFile b3a77eb5-markmon markmon@
+46 silly lockFile b3a77eb5-markmon markmon@
+47 silly resolved [ { name: 'markmon',
+47 silly resolved     description: 'A Markdown live previewer with fast Mathjax re-rendering',
+47 silly resolved     version: '0.0.7',
+47 silly resolved     license: 'MIT',
+47 silly resolved     author:
+47 silly resolved      { name: 'Yao Yujian',
+47 silly resolved        email: 'yyjhao@gmail.com',
+47 silly resolved        url: 'http://yjyao.com' },
+47 silly resolved     dependencies:
+47 silly resolved      { express: '3.x',
+47 silly resolved        'socket.io': '0.9.x',
+47 silly resolved        optimist: '0.6.x',
+47 silly resolved        chokidar: '0.8.x',
+47 silly resolved        mime: '1.2.x' },
+47 silly resolved     files: [ 'bin', 'lib', 'frontend' ],
+47 silly resolved     bin: { markmon: 'bin/markmon' },
+47 silly resolved     main: 'lib/Server.js',
+47 silly resolved     preferGlobal: true,
+47 silly resolved     repository: { type: 'git', url: 'git://github.com/yyjhao/markmon.git' },
+47 silly resolved     keywords: [ 'markdown', 'previewer' ],
+47 silly resolved     bugs: { url: 'https://github.com/yyjhao/markmon/issues' },
+47 silly resolved     directories: { bin: 'bin', lib: 'lib' },
+47 silly resolved     homepage: 'https://github.com/yyjhao/markmon',
+47 silly resolved     _id: 'markmon@0.0.7',
+47 silly resolved     dist:
+47 silly resolved      { shasum: 'ec1a0f7977ca410b00a8c5e6ca9681ccf61854e9',
+47 silly resolved        tarball: 'https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz' },
+47 silly resolved     _from: 'markmon@',
+47 silly resolved     _npmVersion: '1.4.3',
+47 silly resolved     _npmUser: { name: 'yyjhao', email: 'yyjhao@gmail.com' },
+47 silly resolved     maintainers: [ [Object] ],
+47 silly resolved     _shasum: 'ec1a0f7977ca410b00a8c5e6ca9681ccf61854e9',
+47 silly resolved     _resolved: 'https://registry.npmjs.org/markmon/-/markmon-0.0.7.tgz' } ]
+48 info install markmon@0.0.7 into /usr/lib
+49 info installOne markmon@0.0.7
+50 verbose lib/node_modules/markmon unbuild
+51 verbose tar unpack /home/luan/.npm/markmon/0.0.7/package.tgz
+52 silly lockFile e3e164dd-tar-usr-lib-node-modules-markmon tar:///usr/lib/node_modules/markmon
+53 verbose lock tar:///usr/lib/node_modules/markmon /home/luan/.npm/e3e164dd-tar-usr-lib-node-modules-markmon.lock
+54 silly lockFile 0ebb7b95-an-npm-markmon-0-0-7-package-tgz tar:///home/luan/.npm/markmon/0.0.7/package.tgz
+55 verbose lock tar:///home/luan/.npm/markmon/0.0.7/package.tgz /home/luan/.npm/0ebb7b95-an-npm-markmon-0-0-7-package-tgz.lock
+56 silly gunzTarPerm modes [ '755', '644' ]
+57 error Error: EACCES, mkdir '/usr/lib/node_modules/markmon'
+57 error  { [Error: EACCES, mkdir '/usr/lib/node_modules/markmon']
+57 error   errno: 3,
+57 error   code: 'EACCES',
+57 error   path: '/usr/lib/node_modules/markmon',
+57 error   fstream_type: 'Directory',
+57 error   fstream_path: '/usr/lib/node_modules/markmon',
+57 error   fstream_class: 'DirWriter',
+57 error   fstream_stack:
+57 error    [ '/usr/lib/node_modules/npm/node_modules/fstream/lib/dir-writer.js:36:23',
+57 error      '/usr/lib/node_modules/npm/node_modules/mkdirp/index.js:46:53',
+57 error      'Object.oncomplete (fs.js:108:15)' ] }
+58 error Please try running this command again as root/Administrator.
+59 error System Linux 4.3.0
+60 error command "/usr/bin/node" "/usr/bin/npm" "install" "-g" "markmon"
+61 error cwd /home/luan/Projetos/distribuicao_de_disciplinas.wiki
+62 error node -v v0.10.37
+63 error npm -v 1.4.28
+64 error path /usr/lib/node_modules/markmon
+65 error fstream_path /usr/lib/node_modules/markmon
+66 error fstream_type Directory
+67 error fstream_class DirWriter
+68 error code EACCES
+69 error errno 3
+70 error stack Error: EACCES, mkdir '/usr/lib/node_modules/markmon'
+71 error fstream_stack /usr/lib/node_modules/npm/node_modules/fstream/lib/dir-writer.js:36:23
+71 error fstream_stack /usr/lib/node_modules/npm/node_modules/mkdirp/index.js:46:53
+71 error fstream_stack Object.oncomplete (fs.js:108:15)
+72 verbose exit [ 3, true ]

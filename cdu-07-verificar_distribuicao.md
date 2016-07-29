@@ -44,7 +44,7 @@
 **Tarefa para quarta-feira 27-07**
 - Equipe: Luan e Julian
 
-- Pré condições 
+- Pré condições
     - Sistema deve possuir uma distribuição atualmente aberta
 
 - Pós condições
@@ -56,7 +56,7 @@
         - Distribuição deve ter 1 ou mais disciplinas associadas;
         - Cada disciplina deve ter 1 ou mais professores associados;
         - Disciplina deve ter uma carga horária;
-        - Distribuição deve ter um período de valor válido (igual ou maior que o atual); 
+        - Distribuição deve ter um período de valor válido (igual ou maior que o atual);
     - Valores inválidos
         - Estado da distribuição for "fechada";
         - Não haver disciplinas atribuídas à distribuição;
@@ -70,29 +70,101 @@
 
 #### Função: Distribuicao.buscarPorSemestreAberto(semestre)
 **Tarefa para quarta-feira 27-07**
-- Equipe: Mannuel e Nirvana
+##### Equipe: Mannuel e Nirvana
+##### Pré-condições
+    - Período Válido.
+##### Pós-condições
+    - A função retorna uma distribuição contendo o curso e as respectivas disciplinas para cada professor.
+##### Classes de valores do domínio de entrada
+###### Valores válidos
+      - Período (Corrente e Futuro).
+###### Valores inválidos
+      - Período Passado (Fechado).
 
-- Pré e pós condições
+##### TC01 - PERÍODO VÁLIDO
+###### Condições:
+O período possui status “aberto”;
+O período ter uma referência em distribuição.
 
-- Classes de valores do domínio de entrada
-    - Valores válidos
-    - Valores inválidos
+###### Comportamento Esperado:
+A função retorna uma distribuição contendo o curso e as respectivas disciplinas para cada professor.
 
-- Código inicial de teste
+##### TC 02 - PERÍODO FECHADO
+###### Condições:
+O período possui status como “fechado”.
+
+###### Comportamento Esperado:
+A função retorna a exceção “período fechado”.
+
+##### TC 03 - PERÍODO VÁLIDO SEM RELAÇÃO COM DISTRIBUIÇÃO
+###### Condições:
+O período possui status como “aberto”;
+O período não possui referência com Distribuição.
+
+###### Comportamento Esperado:
+A função retorna a exceção “período com Distribuição ausente”.
+
+
 
 
 #### Função: objetoDistribuicao.listarInconformidadesDeDisciplinas()
 **Tarefa para quarta-feira 27-07**
-- Equipe: Duarte e Jamilo
 
-- Pré e pós condições
+##### Equipe: Duarte e Jamillo
 
-- Classes de valores do domínio de entrada
-    - Valores válidos
-    - Valores inválidos
+##### Pré-condições
+    - Distribuição aberta.
 
-- Código inicial de teste
+##### Pós-condições
+    - Sistema entrega uma lista das inconformidades por disciplina.
 
+##### Classes de valores do domínio de entrada
+
+###### Valores válidos
+    - Disciplinas com professor(es) associados;
+    - Disciplinas inseridas no curso no semestre informado;
+
+###### Valores inválidos
+    - Disciplinas sem professores;
+    - Disciplinas ainda não distribuídas no semestre especificado.
+
+###### Instruções
+    1. Criar classe filha de Distribuíção (`DistribuicaoProxy`) para habilitar a manipulação dos dados internos (protegidos) para criação do cenário;
+    2. Criar base de caso de teste:
+    3. Criar uma instância da classe `DistribuicaoProxy`;
+        a. Definir um semestre para a instância;
+        b. Definir um curso;
+        c. Definir uma lista com 3 disciplinas válidas;
+        d. Definir uma lista com 3 de professores válidos;
+
+##### 1. Sucesso
+
+###### Condições:
+Todas as disciplinas estarem associadas ao curso naquela instância da distribuíção;
+Todas disciplinas estarem associadas com um professor;
+
+###### Comportamento esperado:
+O método deverá retornar uma lista com nenhuma inconformidade (lista vazia).
+
+##### 2. Disciplina sem ligação com distribuíção
+
+##### Condições:
+Criar uma disciplina sem associação com a instância da distribuíção;
+Todas disciplinas associadas a instância de distribuíção devem ter, pelo menos, um um professor associado;
+
+###### Comportamento esperado:
+O método deverá retornar uma lista com 1 inconformidades: “A disciplina ‘X’ não está na distribuíção.”;
+
+##### 3. Disciplina sem professor
+
+###### Condições:
+
+Todas as disciplinas estarem associadas ao curso naquela instância da distribuíção;
+Criar 1 disciplina sem nenhum professor associado;
+
+###### Comportamento esperado:
+
+O método deverá retornar uma lista com 1 inconformidades: “A disciplina ‘X’ não possui nenhum professor associado.”;
 
 #### Função: objetoDistribuicao.listarInconformidadesDeProfessores()
 **Tarefa para quarta-feira 27-07**

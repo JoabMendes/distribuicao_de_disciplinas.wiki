@@ -137,7 +137,7 @@ A função retorna a exceção “período com Distribuição ausente”.
     c. Definir uma lista com 3 disciplinas válidas;
     d. Definir uma lista com 3 de professores válidos;
 
-##### 1. Sucesso
+##### Caso de teste 1. Sucesso
 
 ###### Condições:
 Todas as disciplinas estarem associadas ao curso naquela instância da distribuíção;
@@ -147,7 +147,7 @@ Todas disciplinas estarem associadas com um professor;
 ###### Comportamento esperado:
 O método deverá retornar uma lista com nenhuma inconformidade (lista vazia).
 
-##### 2. Disciplina sem ligação com distribuíção
+##### Caso de teste 2. Disciplina sem ligação com distribuíção
 
 ##### Condições:
 Criar uma disciplina sem associação com a instância da distribuíção;
@@ -157,7 +157,7 @@ Todas disciplinas associadas a instância de distribuíção devem ter, pelo men
 ###### Comportamento esperado:
 O método deverá retornar uma lista com 1 inconformidades: “A disciplina ‘X’ não está na distribuíção.”;
 
-##### 3. Disciplina sem professor
+##### Caso de teste 3. Disciplina sem professor
 
 ###### Condições:
 
@@ -171,15 +171,48 @@ O método deverá retornar uma lista com 1 inconformidades: “A disciplina ‘X
 
 #### Função: objetoDistribuicao.listarInconformidadesDeProfessores()
 **Tarefa para quarta-feira 27-07**
-- Equipe: Adolfo (fonfon), Joabe e Pedro
-
-- Pré e pós condições
-
-- Classes de valores do domínio de entrada
+##### Equipe: Adolfo (fonfon), Joabe e Pedro
+##### Pré-condições
+- Ter lista de professores vinculados à distribuição
+##### Pós-condições
+- Lista de inconformidades
+##### Classes de valores do domínio de entrada
+###### Considerando a lista de com professores a serem verificados
+- Valores válidos
+    - lista de professores > 0
+- Valores inválidos
+    - lista de professores vazia → throws NaoHaProfessoresNaDistribuicao
+    - lista de professores nula → throws ListaDeProfessoresNula
+###### Considerando a inconformidade de cada professor dentro da lista e os tipos de contratos 40h, 20h, DE
+- Professores 40h e DE
     - Valores válidos
+        - CH = 14ha
     - Valores inválidos
+        - 14ha < CH < 14ha
+- Professores 20h
+    - Valores válidos
+        - CH = 11ha
+    - Valores inválidos
+        - 11ha < CH < 11ha
+##### Casos de teste
+###### Classe Inconformidade
+- Atributos
+    - Professor professor;
+    - int disparidade; // (quantidade de horas acima ou abaixo do ideal para aquele professor)
+###### Caso de teste 1: Vericar se função com lista vazia retorna exception NaoHaProfessoresNaDistribuicao.
+ 1. Chamar função listarInconformidadesDeProfessores de incocom lista vazia.
+ 1. Verificar se é verdade que a função respondeu com NaoHaProfessoresNaDistribuicao.
+###### Caso de teste 2: Vericar se função com lista nula retorna exception ListaDeProfessoresNula.
+ 1. Chamar função _listarInconformidadesDeProfessores_ de incocom lista nula.
+ 1.Verificar se é verdade que a função respondeu com ListaDeProfessoresNula.
+###### Caso de teste 3: Verificar se cada professor retornado na função possui a inconformidades definidas.
+ - Inconformidade 1 (IN1): Ser professor de 20hs e tem menos ou mais do que 11ha de carga horária.
+ - Inconformidade 2 (IN2): Ser professor de 40hs e tem menos ou mais do que 14ha de carga horária.
+ - Inconformidade 3 (IN3): Ser professor de DE e tem menos ou mais do que 14ha de carga horária.
 
-- Código inicial de teste
+ 1. Verificar se IN1 é verdade para cada um dos elementos professores da lista retornada pela função listarInconformidadesDeProfessores.
+ 1. Verificar se IN2 é verdade para cada um dos elementos professores da lista retornada pela função listarInconformidadesDeProfessores.
+ 1. Verificar se IN3 é verdade para cada um dos elementos professores da lista retornada pela função listarInconformidadesDeProfessores.
 
 
 #### Função: Inconformidades.criarLista(distribuicao, disciplinas, professores)

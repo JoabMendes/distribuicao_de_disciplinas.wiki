@@ -113,34 +113,35 @@ A função retorna a exceção “período com Distribuição ausente”.
 ##### Equipe: Duarte e Jamillo
 
 ##### Pré-condições
-    - Distribuição aberta.
+- Distribuição aberta.
 
 ##### Pós-condições
-    - Sistema entrega uma lista das inconformidades por disciplina.
+- Sistema entrega uma lista das inconformidades por disciplina.
 
 ##### Classes de valores do domínio de entrada
 
 ###### Valores válidos
-    - Disciplinas com professor(es) associados;
-    - Disciplinas inseridas no curso no semestre informado;
+- Disciplinas com professor(es) associados;
+- Disciplinas inseridas no curso no semestre informado;
 
 ###### Valores inválidos
-    - Disciplinas sem professores;
-    - Disciplinas ainda não distribuídas no semestre especificado.
+- Disciplinas sem professores;
+- Disciplinas ainda não distribuídas no semestre especificado.
 
 ###### Instruções
-    1. Criar classe filha de Distribuíção (`DistribuicaoProxy`) para habilitar a manipulação dos dados internos (protegidos) para criação do cenário;
-    2. Criar base de caso de teste:
-    3. Criar uma instância da classe `DistribuicaoProxy`;
-        a. Definir um semestre para a instância;
-        b. Definir um curso;
-        c. Definir uma lista com 3 disciplinas válidas;
-        d. Definir uma lista com 3 de professores válidos;
+1. Criar classe filha de Distribuíção (`DistribuicaoProxy`) para habilitar a manipulação dos dados internos (protegidos) para criação do cenário;
+2. Criar base de caso de teste:
+3. Criar uma instância da classe `DistribuicaoProxy`;
+    a. Definir um semestre para a instância;
+    b. Definir um curso;
+    c. Definir uma lista com 3 disciplinas válidas;
+    d. Definir uma lista com 3 de professores válidos;
 
 ##### 1. Sucesso
 
 ###### Condições:
 Todas as disciplinas estarem associadas ao curso naquela instância da distribuíção;
+
 Todas disciplinas estarem associadas com um professor;
 
 ###### Comportamento esperado:
@@ -150,6 +151,7 @@ O método deverá retornar uma lista com nenhuma inconformidade (lista vazia).
 
 ##### Condições:
 Criar uma disciplina sem associação com a instância da distribuíção;
+
 Todas disciplinas associadas a instância de distribuíção devem ter, pelo menos, um um professor associado;
 
 ###### Comportamento esperado:
@@ -160,6 +162,7 @@ O método deverá retornar uma lista com 1 inconformidades: “A disciplina ‘X
 ###### Condições:
 
 Todas as disciplinas estarem associadas ao curso naquela instância da distribuíção;
+
 Criar 1 disciplina sem nenhum professor associado;
 
 ###### Comportamento esperado:

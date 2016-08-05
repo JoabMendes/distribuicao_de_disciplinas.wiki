@@ -83,11 +83,10 @@
 
 ##### TC01 - PERÍODO VÁLIDO
 ###### Condições:
-O período possui status “aberto”;
-O período ter uma referência em distribuição.
+A distribuição possui status “aberto”;
 
 ###### Comportamento Esperado:
-A função retorna uma distribuição contendo o curso e as respectivas disciplinas para cada professor.
+A função retorna uma distribuição (contendo o curso e as respectivas disciplinas para cada professor).
 
 ##### TC 02 - PERÍODO FECHADO
 ###### Condições:
@@ -95,17 +94,6 @@ O período possui status como “fechado”.
 
 ###### Comportamento Esperado:
 A função retorna a exceção “período fechado”.
-
-##### TC 03 - PERÍODO VÁLIDO SEM RELAÇÃO COM DISTRIBUIÇÃO
-###### Condições:
-O período possui status como “aberto”;
-O período não possui referência com Distribuição.
-
-###### Comportamento Esperado:
-A função retorna a exceção “período com Distribuição ausente”.
-
-
-
 
 #### Função: objetoDistribuicao.listarInconformidadesDeDisciplinas()
 **Tarefa para quarta-feira 27-07**

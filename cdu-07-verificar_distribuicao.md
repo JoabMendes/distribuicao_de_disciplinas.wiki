@@ -206,14 +206,32 @@ O método deverá retornar uma lista com 1 inconformidades: “A disciplina ‘X
 #### Função: Inconformidades.criarLista(distribuicao, disciplinas, professores)
 **Tarefa para quarta-feira 27-07**
 - Equipe: Jefferson e Maria Júlia
+Função: criar lista de inconformidades
 
-- Pré e pós condições
+**Assinatura:** Inconformidades.criarLista(distribuicao, disciplinas, professores)
 
-- Classes de valores do domínio de entrada
-    - Valores válidos
-    - Valores inválidos
+**Pré-condições:**
 
-- Código inicial de teste
+* objetos distribuição, disciplinas e professores não podem ser todos nulos
+* objeto distribuição precisa ser da classe Distribuição
+* objeto disciplinas precisa ser uma coleção da classe Disciplina
+* objeto professores precisa ser uma coleção da classe Professor
+
+**Pós-condições:**
+
+* Criar uma lista com as inconformidades
+
+**Classes de valores do domínio de entrada**
+
+**Valores válidos:**
+
+* objeto distribuição precisa ser da classe Distribuição
+* objeto disciplinas precisa ser uma coleção da classe Disciplina
+* objeto professores precisa ser uma coleção da classe Professor
+
+**Valores inválidos:**
+
+* objetos distribuição, disciplinas e professores não podem ser todos nulos
 
 
 ###

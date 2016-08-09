@@ -231,7 +231,46 @@ Função: criar lista de inconformidades
 
 **Valores inválidos:**
 
-* objetos distribuição, disciplinas e professores não podem ser todos nulos
+* objetos distribuição, disciplinas e professores podem ser todos nulos
 
+**TC01 - Criar lista de inconformidades com parâmetros nulos**
+
+*Condições:*
+
+Chamar a função criarLista de Inconformidades passando todos os parâmetros como nulos.
+
+*Comportamento Esperado:*
+
+A função retorna uma lista vazia.
+
+**TC02 - Criar lista de inconformidades com 1 parâmetro nulo**
+
+*Condições:*
+
+Chamar a função criarLista de Inconformidades passando apenas um parâmetro nulo.
+
+*Comportamento Esperado:*
+
+A função retorna uma lista contendo as inconformidades dos parâmetros válidos que foram passados.
+
+**TC03 - Criar lista de inconformidades com 2 parâmetros nulos**
+
+*Condições:*
+
+Chamar a função criarLista de Inconformidades passando 2 parâmetros nulos.
+
+*Comportamento Esperado:*
+
+A função retorna uma lista contendo as inconformidades do parâmetros válido.
+
+**TC04 - Criar lista de inconformidades com todos os parâmetros**
+
+*Condições:*
+
+Chamar a função criarLista de Inconformidades passando todos os parâmetros válidos.
+
+*Comportamento Esperado:*
+
+A função retorna uma lista contendo as inconformidades dos parâmetros que foram passados.
 
 ###

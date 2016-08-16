@@ -1,6 +1,14 @@
-# Função: Distribuicao.buscarPorSemestreAberto(semestre)
+# Função: Distribuicao.buscarPorSemestreAberto(Periodo periodo)
 
 Equipe: Mannuel e Nirvana (Descrição do teste)
+
+## Descrição da função:
+
+`Distribuicao.buscarPorSemestreAberto()` recebe um período como parâmetro, esse período é validado:
+
+- Se o seu estado é "aberto", uma distribuição é retornada para aquele período.
+- Se o seu estado é "fechado", retorna um execção "Periodo informado é inválido".
+
 
 ## Pré-condições
 
